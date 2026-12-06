@@ -11,7 +11,7 @@ I am a postdoctoral fellow at City University of Hong Kong, working with Prof. [
 
 💻 Research Interests 💻
 ======
-My research interests lie in the theory and application of machine learning, particularly in statistical machine learning theory, unsupervised learning, and agent learning. If you want to have a chat, please always feel free to contact me through Email!
+My research interests lie in the theory and application of machine learning, particularly in statistical machine learning theory, unsupervised learning, and posting training pf LLM. If you want to have a chat, please always feel free to contact me through Email!
 
 🎊 News 🎊
 ======
