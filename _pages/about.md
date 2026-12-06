@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a postdoctoral fellow at City University of Hong Kong, working with Prof. [Ziye Ma](https://gavenma.github.io). I obtained my Ph.D degree, advised by Prof. [Hong Chen](https://chenhongml.github.io), at the College of Informatics, Huazhong Agricultural University (2022.9-2026.6). I previously visited the Gaoling School of Artificial Intelligence, Renmin University of China, advised by Prof. [Yong Liu](https://liuyonggsai.github.io/chinese/) (Oct. 2023 - Mar. 2024). Subsequently, I was jointly advised by Prof. [Yiming Ying](https://www.sydney.edu.au/science/about/our-people/academic-staff/yiming-ying.html), University of Sydney, for a joint PhD program of Chinese Government Scholarship to Study Abroad (Jul. 2024 - Dec. 2025).
+I am a postdoctoral fellow at City University of Hong Kong, working with Prof. [Ziye Ma](https://gavenma.github.io). I obtained my Ph.D degree, advised by Prof. [Hong Chen](https://chenhongml.github.io), at the College of Informatics, Huazhong Agricultural University (Step. 2022 - Jun. 2026). I previously visited the Gaoling School of Artificial Intelligence, Renmin University of China, advised by Prof. [Yong Liu](https://liuyonggsai.github.io/chinese/) (Oct. 2023 - Mar. 2024). Subsequently, I was jointly advised by Prof. [Yiming Ying](https://www.sydney.edu.au/science/about/our-people/academic-staff/yiming-ying.html), University of Sydney, for a joint PhD program of Chinese Government Scholarship to Study Abroad (Jul. 2024 - Dec. 2025).
 
 💻 Research Interests 💻
 ======
