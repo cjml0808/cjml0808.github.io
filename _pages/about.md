@@ -168,4 +168,4 @@ awards:
 # 下方分隔线之后是个人简介正文，可以直接写 Markdown。职位、单位和导师由上方资料自动生成。
 ---
 
-I study how machine learning models generalize to new data. My work explores how labeling errors affect contrastive learning and how algorithmic stability relates to generalization in pairwise and triplet learning.
+My research interests lie in the theory and application of machine learning, particularly in statistical machine learning theory, unsupervised learning, and posting training pf LLM. If you want to have a chat, please always feel free to contact me through Email!
