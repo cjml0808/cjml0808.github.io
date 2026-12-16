@@ -22,7 +22,11 @@ The paper "How does Labeling Error Impact Contrastive Learning? A Perspective fr
 
 - Disentangling Inter-Class Visual Similarity: A Contrastive Learning Framework for Citrus Disease Classification [Paper](https://arxiv.org/pdf/2507.11171)<br>**Jun Chen**, Yanfang Tao, Yonghua Yu, Yaohui Chen, Zhibin Pan*. 2026.
 
-- 
+- Rethinking Normalization in Sharpness-Aware Minimization: An Algorithmic Stability and Generalization Perspective
+<br>Xinyue Liu, Hong Chen, **Jun Chen***, Bin Gu. 2026.
+
+- Unveiling Lookahead’s Potential in Sharpness-Aware Minimization: Convergence and Generalization Revisited
+<br>Xinyue Liu, Xue Jiang, **Jun Chen***, Bin Gu, Feng Zheng, Rushi Lan, Hong Chen*. 2026.
 
 📄 Publications 📄
 ======
