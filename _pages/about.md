@@ -44,6 +44,18 @@ papers:
     authors: "Jun Chen, Yanfang Tao, Yonghua Yu, Yaohui Chen, Zhibin Pan*"
     url: "https://arxiv.org/pdf/2507.11171"
 
+  - type: preprint
+    year: 2026
+    venue: "Preprint"
+    title: "Rethinking Normalization in Sharpness-Aware Minimization: An Algorithmic Stability and Generalization Perspective"
+    authors: "Xinyue Liu, Hong Chen, Jun Chen*, Bin Gu"
+
+  - type: preprint
+    year: 2026
+    venue: "Preprint"
+    title: "Unveiling Lookahead’s Potential in Sharpness-Aware Minimization: Convergence and Generalization Revisited"
+    authors: "Xinyue Liu, Xue Jiang, Jun Chen*, Bin Gu, Feng Zheng, Rushi Lan, Hong Chen*"
+
   - type: conference
     year: 2025
     venue: "ICML"
