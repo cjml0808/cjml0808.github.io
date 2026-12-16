@@ -20,7 +20,9 @@ The paper "How does Labeling Error Impact Contrastive Learning? A Perspective fr
 📄 Preprints 📄
 ======
 
-- Clustering-Guided Multi-Layer Contrastive Representation Learning for Citrus Disease Classification [Paper](https://arxiv.org/pdf/2507.11171)<br>**Jun Chen**, Yonghua Yu, Weifu Li, Yaohui Chen, Hong Chen*. 2025.
+- Disentangling Inter-Class Visual Similarity: A Contrastive Learning Framework for Citrus Disease Classification [Paper](https://arxiv.org/pdf/2507.11171)<br>**Jun Chen**, Yanfang Tao, Yonghua Yu, Yaohui Chen, Zhibin Pan*. 2026.
+
+- 
 
 📄 Publications 📄
 ======
