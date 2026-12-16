@@ -158,6 +158,8 @@ journals: "JMLR, TNNLS, and TMLR"
 
 # 荣誉奖项
 awards:
+  - year: 2026
+    name: "Silver Reviewer in ICML 2026"
   - year: 2025
     name: "National Scholarship for Doctoral Students"
   - year: 2024
