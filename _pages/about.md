@@ -37,26 +37,26 @@ news:
 # type 填 conference（会议）、journal（期刊）或 preprint（预印本）。
 # 作者用英文逗号分隔。自己的名字会自动加粗，名字后的 * 和 # 自动变成上标。
 papers:
-  - type: preprint and submission
+  - type: preprint
     year: 2026
     venue: "Preprint"
     title: "Disentangling Inter-Class Visual Similarity: A Contrastive Learning Framework for Citrus Disease Classification"
     authors: "Jun Chen, Yanfang Tao, Yonghua Yu, Yaohui Chen, Zhibin Pan*"
     url: "https://arxiv.org/pdf/2507.11171"
 
-  - type: preprint and submission
+  - type: preprint
     year: 2026
     venue: "Preprint"
     title: "Rethinking Normalization in Sharpness-Aware Minimization: An Algorithmic Stability and Generalization Perspective"
     authors: "Xinyue Liu, Hong Chen, Jun Chen*, Bin Gu"
 
-  - type: preprint and submission
+  - type: preprint
     year: 2026
     venue: "Preprint"
     title: "Unveiling Lookahead’s Potential in Sharpness-Aware Minimization: Convergence and Generalization Revisited"
     authors: "Xinyue Liu, Xue Jiang, Jun Chen*, Bin Gu, Feng Zheng, Rushi Lan, Hong Chen*"
 
-  - type: preprint and submission
+  - type: preprint
     year: 2026
     venue: "Preprint"
     title: "Joint Pre-Training for Citrus Disease Classification: Mitigating Class Imbalance with Inter-Class Symptom Ambiguity"
