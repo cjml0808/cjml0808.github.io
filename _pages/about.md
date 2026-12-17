@@ -53,14 +53,14 @@ papers:
   - type: preprint
     year: 2026
     venue: "Preprint"
-    title: "Unveiling Lookahead’s Potential in Sharpness-Aware Minimization: Convergence and Generalization Revisited"
-    authors: "Xinyue Liu, Xue Jiang, Jun Chen*, Bin Gu, Feng Zheng, Rushi Lan, Hong Chen*"
-
-  - type: preprint
-    year: 2026
-    venue: "Preprint"
     title: "Joint Pre-Training for Citrus Disease Classification: Mitigating Class Imbalance with Inter-Class Symptom Ambiguity"
     authors: "Jun Chen, Xinyue Liu, Ruishi Lan, Hong Chen*"
+
+  - type: conference
+    year: 2027
+    venue: "ICLR"
+    title: "Unveiling Lookahead’s Potential in Sharpness-Aware Minimization: Convergence and Generalization Revisited"
+    authors: "Xinyue Liu, Xue Jiang, Jun Chen*, Bin Gu, Feng Zheng, Rushi Lan, Hong Chen*"
 
   - type: conference
     year: 2025
